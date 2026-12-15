@@ -99,6 +99,11 @@ body {
     border-radius: 2px;
 }
 
+/* CSS exercise: Add a max-width for the introductory paragraph on About. */
+.about-intro {
+    color: #475569;
+}
+
 /* Separated Editorial Showcase Items (No Cards, No Transitions) */
 .showcase-item {
     margin-bottom: 4.5rem;

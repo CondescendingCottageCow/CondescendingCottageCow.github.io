@@ -1,25 +1,43 @@
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Oscar Cao | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-
-</nav>
+    <title>Projects | Oscar Cao</title>
+    <link rel="stylesheet" href="../style.css">
+    <script src="../projects.js" defer></script>
 </head>
 <body>
-<!--Header and navigation -->
-  <header class="site-header">
+    <header class="site-header">
         <div class="container">
             <h1 class="logo">Oscar Cao</h1>
             <nav class="nav-links">
-                <a href="index.html">Home</a>
+                <a href="../index.html">Home</a>
                 <a href="about.html">About</a>
-                <a href="projects.html">Projects</a>
+                <a href="projects.html" aria-current="page">Projects</a>
                 <a href="modeling.html">3D Models</a>
                 <a href="education.html">Education</a>
                 <a href="contact.html">Contact</a>
             </nav>
         </div>
     </header>
+
+    <main class="container">
+        <section class="content-section">
+            <div class="section-title-group">
+                <h2>Projects</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <article>
+                <!-- Replace this heading and paragraph with your own project details. -->
+                <h3>Your first project</h3>
+                <button type="button" id="project-toggle" aria-controls="project-details" aria-expanded="false" hidden>
+                    Project details
+                </button>
+                <p id="project-details">Describe what you built, what tools you used, and what you learned.</p>
+            </article>
+        </section>
+    </main>
 </body>
+</html>
