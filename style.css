@@ -169,17 +169,108 @@ body {
 /* Gallery Grid */
 .gallery-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 1rem;
-    margin-top: 2rem;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+    gap: 1.5rem;
 }
 
-.gallery-img {
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
+.media-image {
+    display: block;
+    max-width: 100%;
+    height: auto;
     border-radius: 6px;
     background: #e2e8f0;
+}
+
+.project-render {
+    max-width: min(100%, 40rem);
+}
+
+.gallery-grid figcaption,
+.course-grid figcaption {
+    margin-top: 0.5rem;
+    color: #475569;
+    font-size: 0.95rem;
+}
+
+/* Education */
+.education-intro {
+    display: flex;
+    min-height: clamp(17rem, 32vw, 24rem);
+    margin-top: 1.75rem;
+    color: #fff;
+    /* Campus photo by TheMexicanGentleman, released into the public domain on Wikimedia Commons. */
+    background: linear-gradient(270deg, #005030 0%, rgb(0 80 48 / 94%) 45%, rgb(0 80 48 / 16%) 100%)
+        center / cover no-repeat,
+        #005030 url("assets/medias/cal-poly-pomona-campus.jpg") center 45% / cover no-repeat;
+}
+
+.education-intro-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: clamp(1.5rem, 5vw, 4rem);
+}
+
+.education-intro-text {
+    align-self: flex-end;
+    width: min(100%, 24rem);
+}
+
+.education-intro .section-title-group {
+    margin-bottom: 1rem;
+}
+
+.education-intro .section-title-group h2 {
+    color: #fff;
+    font-size: clamp(2rem, 4.5vw, 3.25rem);
+}
+
+.education-intro .section-divider {
+    background-color: #ffb81c;
+}
+
+.education-intro p {
+    max-width: 33ch;
+    font-size: clamp(1rem, 2vw, 1.2rem);
+}
+
+@media (max-width: 42rem) {
+    .education-intro {
+        background-image: linear-gradient(rgb(0 80 48 / 86%), rgb(0 80 48 / 86%)),
+            url("assets/medias/cal-poly-pomona-campus.jpg");
+        background-position: center, 26% center;
+    }
+
+    .education-intro-text {
+        align-self: flex-start;
+    }
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+    max-width: 36rem;
+}
+
+.course-cover {
+    width: min(100%, 10rem);
+    aspect-ratio: 2 / 3;
+    object-fit: contain;
+}
+
+.course-figure-wide {
+    grid-column: 1 / -1;
+}
+
+.course-list {
+    gap: 0.5rem 1.5rem;
+    margin-top: 1.5rem;
+    padding-inline-start: 1.25rem;
+}
+
+.honors-list {
+    padding-inline-start: 1.25rem;
 }
 
 /* Footer */
