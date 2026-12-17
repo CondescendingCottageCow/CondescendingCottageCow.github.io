@@ -14,7 +14,6 @@
                 <a href="../index.html">Home</a>
                 <a href="about.html">About</a>
                 <a href="projects.html">Projects</a>
-                <a href="modeling.html">3D Models</a>
                 <a href="education.html" aria-current="page">Education</a>
                 <a href="contact.html">Contact</a>
             </nav>
@@ -22,20 +21,21 @@
     </header>
 
     <main>
-        <section class="education-intro">
+        <section class="education-intro" aria-labelledby="education-heading">
             <div class="container education-intro-content">
                 <div class="education-intro-text">
-                    <div class="section-title-group">
-                        <h2>Education</h2>
-                        <div class="section-divider"></div>
-                    </div>
-
+                    <h2 id="education-heading">Education</h2>
                     <p>I’m a third-year undergraduate at Cal Poly Pomona majoring in industrial engineering.</p>
                 </div>
             </div>
+            <p class="education-photo-credit">
+                <a href="https://commons.wikimedia.org/wiki/File:Cal_Poly_Library_Entrance.jpg">Library photo by Victorrocha</a>
+                · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>
+                · Resized and cropped
+            </p>
         </section>
 
-        <section class="container content-section">
+        <section id="coursework" class="container content-section">
             <div class="section-title-group">
                 <h2>Coursework</h2>
                 <div class="section-divider"></div>
@@ -80,7 +80,7 @@
                     <figcaption>Linear Algebra</figcaption>
                 </figure>
                 <figure class="course-figure-wide">
-                    <div class="course-grid">
+                    <div class="course-cover-pair">
                         <img src="../assets/medias/3dmodelinggraphics.jpg"
                              alt="Cover of Fundamentals of Solid Modeling and Graphic Communication"
                              width="240" height="282" class="media-image course-cover" loading="lazy">

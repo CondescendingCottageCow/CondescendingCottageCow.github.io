@@ -24,4 +24,4 @@ At the `TODO`, write an `if`/`else` that checks `projectDetails.hidden`. Set `pr
 
 ## More HTML practice
 
-Follow the prompts inside `<main>` on 3D Models, Education, and Contact to practice adding an image, a list, and a link.
+Use the homepage gallery and the Education honors list as examples for adding an image and a list. Follow the prompt on Contact to practice adding a link.
