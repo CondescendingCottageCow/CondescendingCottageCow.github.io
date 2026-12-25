@@ -395,13 +395,26 @@ body {
 }
 
 .social-links {
-    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: fit-content;
+    margin: 1rem auto 0;
+    list-style: none;
+    text-align: left;
 }
 
 .social-links a {
-    color: #3b82f6;
+    display: inline-flex;
+    align-items: center;
+    color: #93c5fd;
     text-decoration: none;
     font-weight: 500;
+}
+
+.social-links .contact-icon {
+    font-size: 0.85em;
+    stroke: currentColor;
 }
 
 .social-links a:hover {
