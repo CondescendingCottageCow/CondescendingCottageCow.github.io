@@ -308,6 +308,79 @@ body {
     padding-inline-start: 1.25rem;
 }
 
+/* Contact */
+.contact-layout {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+    gap: 3rem;
+    color: #475569;
+    overflow-wrap: anywhere;
+}
+
+.contact-layout h3 {
+    color: #0f172a;
+    font-size: 1.4rem;
+}
+
+.contact-details dl {
+    margin-block: 2rem;
+}
+
+.contact-icon {
+    width: 1.1em;
+    height: 1.1em;
+    margin-right: 0.45em;
+    vertical-align: -0.18em;
+    fill: none;
+    stroke: #2563eb;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.contact-details dt,
+.contact-form label {
+    display: block;
+    margin-top: 1rem;
+    color: #0f172a;
+    font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+    display: block;
+    width: 100%;
+    padding: 0.65rem 0.85rem;
+    margin-top: 0.25rem;
+    border: 1px solid #94a3b8;
+    border-radius: 6px;
+    font: inherit;
+    color: #0f172a;
+    resize: vertical;
+}
+
+.contact-form p {
+    margin: 0.75rem 0 1rem;
+    font-size: 0.9rem;
+}
+
+.contact-button:not([hidden]) {
+    display: inline-block;
+    border: none;
+    border-radius: 6px;
+    padding: 0.75rem 1.25rem;
+    background: #1e293b;
+    color: #fff;
+    font: inherit;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.contact-layout .contact-button:hover {
+    background: #1d4ed8;
+}
+
 /* Footer */
 .site-footer {
     background: #0f172a;
